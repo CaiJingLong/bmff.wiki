@@ -10,4 +10,4 @@ bmff 的文件格式是由 box 组成的，每个 box 都有自己的类型，�
 
 - [介绍](./介绍)
 - [规范文档](https://github.com/CaiJingLong/knowledge/blob/main/filetype/w15177_14496-12_5th.-restyle-R5.doc)
-- [规范中的伪代码](./伪代码)
+- [盒子的伪代码定义](./盒子的伪代码定义)
